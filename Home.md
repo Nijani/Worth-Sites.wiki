@@ -8,3 +8,4 @@
 ### For adding SSL for site [https://www.cloudflare.com/](https://www.cloudflare.com/)
 ### Worth YouTube site [Mix - Website Learners](https://www.youtube.com/watch?v=AJI-ZMD7qWE&list=RDCMUCpWT_QfKk7BJIpn709YgsYA&index=2)
 ### [Earn 20$ Per Day From Google (Step By Step For Beginners)](https://www.youtube.com/watch?v=MTeOlgPijNQ)
+### [Intamojo.com](Intamojo.com) for payment methods of a Wordpress ste
